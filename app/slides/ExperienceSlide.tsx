@@ -1,114 +1,115 @@
 export default function ExperienceSlide() {
   return (
     <div className="slide-container">
-      <div className="slide relative">
-        {/* Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-950/20 via-gray-900/20 to-gray-950/20" />
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:4rem_4rem]" />
+      <div className="slide flex items-center justify-center relative bg-[#f5f1e8]">
+        {/* Paper texture */}
+        <div className="absolute inset-0 opacity-30"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23776d5a' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
+          }}
+        />
 
         {/* Content */}
-        <div className="relative z-10 h-full flex flex-col">
-          {/* Title */}
-          <div className="mb-10">
-            <h2 className="text-6xl font-bold mb-4 text-gray-300">
-              경험의 흐름
+        <div className="relative z-10 max-w-4xl px-16">
+          {/* Section Title */}
+          <div className="mb-12">
+            <p className="text-sm text-[#8a7a6a] font-light mb-2">02</p>
+            <h2 className="text-4xl font-light text-[#2a2419] mb-4">
+              방금 경험한 것
             </h2>
-            <div className="h-1 w-32 bg-gray-500" />
+            <svg className="w-48 h-2" viewBox="0 0 200 8">
+              <path d="M 5 4 Q 50 3 100 4 T 195 4" stroke="#2a2419" strokeWidth="1" fill="none" strokeLinecap="round" />
+            </svg>
           </div>
 
-          {/* Experience Flow */}
-          <div className="flex-1 flex items-center">
-            <div className="w-full space-y-6">
-              {/* Step 1 */}
-              <div className="flex items-center gap-6 group">
-                <div className="flex-shrink-0 w-20 h-20 bg-gray-700 rounded-2xl flex items-center justify-center text-4xl font-bold text-white shadow-lg">
-                  1
-                </div>
-                <div className="flex-1 bg-gradient-to-r from-gray-900/60 to-gray-800/40 backdrop-blur-sm border border-gray-700/40 rounded-xl p-6">
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <h3 className="text-3xl font-bold text-gray-300 mb-2">대기 화면</h3>
-                      <p className="text-xl text-gray-400">"촬영하기" 버튼만 표시</p>
-                    </div>
-                    <div className="bg-black/80 border border-gray-600 rounded-lg px-8 py-4">
-                      <p className="text-white text-center">[촬영하기]</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          {/* Main Statement */}
+          <div className="mb-12 p-6 bg-[#2a2419] text-[#f5f1e8] rounded-lg">
+            <p className="text-2xl leading-relaxed font-light text-center">
+              "인간은 AI를 구분하지 못했습니다"
+            </p>
+          </div>
 
-              {/* Step 2 */}
-              <div className="flex items-center gap-6 group">
-                <div className="flex-shrink-0 w-20 h-20 bg-gray-700 rounded-2xl flex items-center justify-center text-4xl font-bold text-white shadow-lg">
-                  2
-                </div>
-                <div className="flex-1 bg-gradient-to-r from-gray-900/60 to-gray-800/40 backdrop-blur-sm border border-gray-700/40 rounded-xl p-6">
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <h3 className="text-3xl font-bold text-gray-300 mb-2">카운트다운</h3>
-                      <p className="text-xl text-gray-400">화면에 숫자만 표시 (미러링 없음)</p>
-                    </div>
-                    <div className="bg-black/80 border border-gray-600 rounded-lg px-12 py-8">
-                      <p className="text-6xl text-white font-bold text-center">3</p>
-                    </div>
-                  </div>
-                </div>
+          {/* Process Steps */}
+          <div className="space-y-6">
+            {/* Step 1 */}
+            <div className="flex gap-4">
+              <div className="flex-shrink-0 w-10 h-10 rounded-full border-2 border-[#8a7a6a] flex items-center justify-center text-[#5a5040] font-light">
+                1
               </div>
-
-              {/* Step 3 */}
-              <div className="flex items-center gap-6 group">
-                <div className="flex-shrink-0 w-20 h-20 bg-gray-700 rounded-2xl flex items-center justify-center text-4xl font-bold text-white shadow-lg">
-                  3
-                </div>
-                <div className="flex-1 bg-gradient-to-r from-gray-900/60 to-gray-800/40 backdrop-blur-sm border border-gray-700/40 rounded-xl p-6">
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <h3 className="text-3xl font-bold text-gray-300 mb-2">촬영 & 즉시 삭제</h3>
-                      <p className="text-xl text-gray-400">원본은 메모리에서 영구 삭제</p>
-                    </div>
-                    <div className="bg-black/80 border border-gray-600 rounded-lg px-8 py-4">
-                      <p className="text-white text-center">원본 삭제 중...</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Step 4 */}
-              <div className="flex items-center gap-6 group">
-                <div className="flex-shrink-0 w-20 h-20 bg-gray-700 rounded-2xl flex items-center justify-center text-4xl font-bold text-white shadow-lg">
-                  4
-                </div>
-                <div className="flex-1 bg-gradient-to-r from-gray-900/60 to-gray-800/40 backdrop-blur-sm border border-gray-700/40 rounded-xl p-6">
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <h3 className="text-3xl font-bold text-gray-300 mb-2">AI 변환</h3>
-                      <p className="text-xl text-gray-400">랜덤 스타일로 이미지 변환</p>
-                    </div>
-                    <div className="bg-black/80 border border-gray-600 rounded-lg px-8 py-4">
-                      <p className="text-white text-center">AI 변환 중...</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Step 5 */}
-              <div className="flex items-center gap-6 group">
-                <div className="flex-shrink-0 w-20 h-20 bg-gray-700 rounded-2xl flex items-center justify-center text-4xl font-bold text-white shadow-lg">
-                  5
-                </div>
-                <div className="flex-1 bg-gradient-to-r from-gray-900/60 to-gray-800/40 backdrop-blur-sm border border-gray-700/40 rounded-xl p-6">
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <h3 className="text-3xl font-bold text-gray-300 mb-2">결과 제공</h3>
-                      <p className="text-xl text-gray-400">QR 코드로 다운로드</p>
-                    </div>
-                    <div className="bg-black/80 border border-gray-600 rounded-lg px-8 py-4">
-                      <p className="text-white text-center">[AI 이미지]<br/>[QR 코드]</p>
-                    </div>
-                  </div>
-                </div>
+              <div className="pt-1">
+                <h3 className="text-xl text-[#2a2419] mb-1">촬영</h3>
+                <p className="text-base text-[#8a7a6a] font-light">
+                  실제 사진 1장 촬영
+                </p>
               </div>
             </div>
+
+            {/* Step 2 */}
+            <div className="flex gap-4">
+              <div className="flex-shrink-0 w-10 h-10 rounded-full border-2 border-[#8a7a6a] flex items-center justify-center text-[#5a5040] font-light">
+                2
+              </div>
+              <div className="pt-1">
+                <h3 className="text-xl text-[#2a2419] mb-1">AI 생성</h3>
+                <p className="text-base text-[#8a7a6a] font-light">
+                  3장의 미묘한 변형 생성 <span className="italic">(모두 AI)</span>
+                </p>
+              </div>
+            </div>
+
+            {/* Step 3 */}
+            <div className="flex gap-4">
+              <div className="flex-shrink-0 w-10 h-10 rounded-full border-2 border-[#8a7a6a] flex items-center justify-center text-[#5a5040] font-light">
+                3
+              </div>
+              <div className="pt-1">
+                <h3 className="text-xl text-[#2a2419] mb-1">선택</h3>
+                <p className="text-base text-[#8a7a6a] font-light">
+                  "실제 사진"을 고른다고 생각함
+                </p>
+              </div>
+            </div>
+
+            {/* Step 4 */}
+            <div className="flex gap-4">
+              <div className="flex-shrink-0 w-10 h-10 rounded-full border-2 border-[#8a7a6a] flex items-center justify-center text-[#5a5040] font-light">
+                4
+              </div>
+              <div className="pt-1">
+                <h3 className="text-xl text-[#2a2419] mb-1">확인</h3>
+                <p className="text-base text-[#8a7a6a] font-light">
+                  "이게 나 같다"고 확신
+                </p>
+              </div>
+            </div>
+
+            {/* Step 5 */}
+            <div className="flex gap-4">
+              <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#2a2419] flex items-center justify-center text-[#f5f1e8] font-light">
+                5
+              </div>
+              <div className="pt-1">
+                <h3 className="text-xl text-[#2a2419] mb-1">폭로</h3>
+                <p className="text-base text-[#8a7a6a] font-light">
+                  모두 AI 생성이었음
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Arrow */}
+          <div className="my-8 flex justify-center">
+            <svg className="w-12 h-16" viewBox="0 0 40 60">
+              <path d="M 20 5 L 20 45" stroke="#8a7a6a" strokeWidth="1" strokeDasharray="2,3" />
+              <path d="M 15 38 L 20 45 L 25 38" stroke="#8a7a6a" strokeWidth="1" fill="none" />
+            </svg>
+          </div>
+
+          {/* Key Insight */}
+          <div className="border-l-4 border-[#2a2419] pl-6 py-3">
+            <p className="text-lg text-[#5a5040] leading-relaxed font-light italic">
+              선택 후 알게 되는 것이 기만입니다
+            </p>
           </div>
         </div>
       </div>

@@ -1,54 +1,66 @@
 export default function CoverSlide() {
   return (
     <div className="slide-container">
-      <div className="slide flex flex-col items-center justify-center relative">
-        {/* Background grid pattern */}
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-950/20 via-purple-950/20 to-blue-950/20" />
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:4rem_4rem]" />
+      <div className="slide flex items-center justify-center relative bg-[#f5f1e8]">
+        {/* Paper texture */}
+        <div className="absolute inset-0 opacity-30"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23776d5a' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
+          }}
+        />
 
         {/* Content */}
-        <div className="relative z-10 text-center space-y-12">
-          {/* Main Title with gradient */}
-          <div className="space-y-6">
-            <h1 className="text-8xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-gray-400 via-gray-300 to-gray-400 bg-clip-text text-transparent">
-                부재의 증명사진
-              </span>
+        <div className="relative z-10 max-w-4xl px-16">
+          {/* Main Title */}
+          <div className="mb-12">
+            <h1 className="text-7xl font-light tracking-tight text-[#2a2419] mb-6">
+              원본 / 원본
             </h1>
-            <div className="h-1 w-64 mx-auto bg-gradient-to-r from-transparent via-gray-500 to-transparent" />
+
+            {/* Hand-drawn underline SVG */}
+            <svg className="w-96 h-3 mb-8" viewBox="0 0 400 12">
+              <path
+                d="M 5 8 Q 100 6 200 7 T 395 8"
+                stroke="#2a2419"
+                strokeWidth="1.5"
+                fill="none"
+                strokeLinecap="round"
+              />
+            </svg>
+
+            <p className="text-4xl text-[#5a5040] font-light mb-4">
+              原本 / 遠本
+            </p>
+            <p className="text-2xl text-[#8a7a6a] font-light italic">
+              The Original / The Distant
+            </p>
           </div>
 
-          {/* Subtitle */}
-          <p className="text-3xl text-gray-400 font-light tracking-wide italic">
-            Proof of Absence
-          </p>
+          {/* Metadata */}
+          <div className="mt-20 space-y-3 text-[#5a5040]">
+            <p className="text-lg font-light">
+              AI Interactive Photobooth Installation
+            </p>
+            <p className="text-lg font-light">
+              2025
+            </p>
 
-          {/* Project info */}
-          <div className="space-y-4 pt-8">
-            <div className="inline-block bg-gradient-to-r from-blue-950/50 to-purple-950/50 backdrop-blur-sm border border-blue-500/30 rounded-2xl px-12 py-8">
-              <div className="space-y-3 text-gray-300">
-                <p className="text-xl">
-                  <span className="text-blue-400 font-semibold">과목:</span> 재료와 제작방법 2
-                </p>
-                <p className="text-xl">
-                  <span className="text-blue-400 font-semibold">교수:</span> 최민규 교수님
-                </p>
-                <div className="h-px w-full bg-gradient-to-r from-transparent via-blue-500/50 to-transparent my-3" />
-                <p className="text-2xl font-semibold text-white">
-                  유재영
-                </p>
-              </div>
-            </div>
+            {/* Small arrow SVG */}
+            <svg className="w-32 h-8 mt-6" viewBox="0 0 120 30">
+              <path
+                d="M 5 15 L 95 15 M 85 8 L 95 15 L 85 22"
+                stroke="#8a7a6a"
+                strokeWidth="1"
+                fill="none"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+
+            <p className="text-base text-[#8a7a6a] pt-4">
+              유재영
+            </p>
           </div>
-
-          {/* Decorative elements */}
-          <div className="absolute -top-20 -left-20 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl animate-pulse" />
-          <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-purple-500/10 rounded-full blur-3xl animate-pulse delay-1000" />
-        </div>
-
-        {/* Footer hint */}
-        <div className="absolute bottom-12 text-gray-500 text-sm animate-bounce">
-          Press Space or → to continue
         </div>
       </div>
     </div>

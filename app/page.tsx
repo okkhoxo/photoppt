@@ -11,10 +11,10 @@ import IntentionSlide from './slides/IntentionSlide'
 const slides = [
   CoverSlide,
   IntentionSlide,
-  ProblemSlide,
-  ConceptSlide,
   ExperienceSlide,
+  ConceptSlide,
   HardwareSlide,
+  ProblemSlide,
 ]
 
 export default function Home() {
@@ -36,7 +36,7 @@ export default function Home() {
   const CurrentSlideComponent = slides[currentSlide]
 
   return (
-    <div className="relative w-screen h-screen bg-gradient-to-br from-gray-950 via-gray-900 to-gray-950">
+    <div className="relative w-screen h-screen bg-[#f5f1e8]">
       <CurrentSlideComponent />
 
       {/* Navigation dots */}
@@ -45,10 +45,10 @@ export default function Home() {
           <button
             key={index}
             onClick={() => setCurrentSlide(index)}
-            className={`w-3 h-3 rounded-full transition-all duration-300 ${
+            className={`w-2 h-2 rounded-full transition-all duration-300 ${
               index === currentSlide
-                ? 'bg-blue-500 w-8'
-                : 'bg-gray-600 hover:bg-gray-500'
+                ? 'bg-[#5a5040] w-6'
+                : 'bg-[#c4b8a8] hover:bg-[#8a7a6a]'
             }`}
             aria-label={`Go to slide ${index + 1}`}
           />
@@ -56,12 +56,12 @@ export default function Home() {
       </div>
 
       {/* Slide counter */}
-      <div className="fixed bottom-8 right-8 text-gray-400 text-sm font-mono z-50">
+      <div className="fixed bottom-8 right-8 text-[#8a7a6a] text-xs font-light z-50">
         {currentSlide + 1} / {slides.length}
       </div>
 
       {/* Instructions */}
-      <div className="fixed top-8 right-8 text-gray-500 text-xs font-mono z-50">
+      <div className="fixed top-8 right-8 text-[#8a7a6a] text-xs font-light z-50">
         ← → 또는 Space: 슬라이드 이동
       </div>
     </div>
